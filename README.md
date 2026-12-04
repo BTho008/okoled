@@ -8,7 +8,7 @@
 
 ---
 
-Økoled erstatter de vanlige Excel-malene. Du fyller inn tallene fra oppgaven, og appen regner ut svarene og tegner grafene. Med **Kopier bilde** på hvert kort limer du tabeller og grafer rett inn i Word.
+Økoled erstatter de vanlige Excel-malene. Du fyller inn tallene fra oppgaven, og appen regner ut svarene og tegner grafene. Alle knappene ligger i båndet øverst, slik som i Excel. Med **Kopier bilde** på hvert kort limer du tabeller og grafer rett inn i Word.
 
 ![KRV-analyse med nøkkeltall og nullpunktdiagram](bilder/krv.png)
 
@@ -34,6 +34,16 @@
 - «Vis utregning» viser hvordan hvert tall er regnet ut
 
 ![Prisberegning med selvkostmetoden](bilder/pris.png)
+
+**Tegn i diagram**
+- Sett inn tekst, piler, linjer, klammer, ringer, bokser, punkter og fargede områder i diagrammene
+- Avlesning: klikk på et punkt og få stiplede linjer til aksene med verdiene
+- Figurene fester seg til punkter og kryss på linjene, for eksempel nullpunktet
+- Endre aksetitlene, eller skjul appens egne merknader og tegn alt selv
+- Angre, gjør om, dupliser, kopier og lim inn
+- Tegningene lagres i oppgavefilen og kommer med når du kopierer diagrammet som bilde
+
+![Tegn i diagram med tekst, pil, avlesning og farget område](bilder/tegn.png)
 
 **Lagring**
 - Hver oppgave lagres som en `.okoled`-fil som du kan åpne igjen senere
