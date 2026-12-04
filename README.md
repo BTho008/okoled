@@ -1,4 +1,4 @@
-<p align="center"><img src="bilder/ikon.png" width="120" alt="Økoled-ikonet: et nullpunktdiagram tegnet på millimeterpapir"></p>
+<p align="center"><img src="bilder/ikon.png" width="120" alt="Økoled-ikonet: et hvitt nullpunktdiagram på blå bakgrunn"></p>
 
 <h1 align="center">Økoled</h1>
 
