@@ -43,12 +43,12 @@
 
 Last ned riktig fil fra [Releases](https://github.com/BTho008/okoled/releases/latest):
 
-| Datamaskin | Fil |
-|---|---|
-| Mac med M-brikke (M1, M2, M3 …) | `Okoled-…-arm64.dmg` |
-| Mac med Intel-prosessor | `Okoled-…-x64.dmg` |
-| Windows, med installasjon | `Okoled-Setup-….exe` |
-| Windows, uten installasjon | `Okoled-Portable-….exe` |
+| Plattform | Arkitektur | Fil |
+|---|---|---|
+| macOS | Apple Silicon (ARM64) | `Okoled-…-arm64.dmg` |
+| macOS | Intel (x64) | `Okoled-…-x64.dmg` |
+| Windows | Installasjonsprogram (x64) | `Okoled-Setup-….exe` |
+| Windows | Portabel versjon (x64) | `Okoled-Portable-….exe` |
 
 Appen er ikke signert med et betalt utviklersertifikat, så systemet advarer første gang du åpner den:
 
