@@ -45,6 +45,11 @@
 
 ![Tegn i diagram med tekst, pil, avlesning og farget område](bilder/tegn.png)
 
+**Regn i feltene**
+- Skriv en formel som i Excel, for eksempel `=2+2` eller `=(400+50)*1,2`, i alle tallfelt
+- Svaret vises mens du skriver, og feltet husker formelen så du kan endre den senere
+- Bruk `+ - * / ^`, parenteser og prosent (`=2000*25%`)
+
 **Lagring**
 - Hver oppgave lagres som en `.okoled`-fil som du kan åpne igjen senere
 - Hurtigtaster: ⌘S / Ctrl+S lagrer, ⌘O / Ctrl+O åpner og ⌘N / Ctrl+N lager en ny oppgave
@@ -64,6 +69,12 @@ Appen er ikke signert med et betalt utviklersertifikat, så systemet advarer fø
 
 - **Mac:** Åpne `.dmg`-filen og dra Økoled til Programmer. Første gang høyreklikker du appen og velger **Åpne**, og så **Åpne** igjen. Hvis det ikke går, åpner du **Systeminnstillinger → Personvern og sikkerhet** og trykker **Åpne likevel**.
 - **Windows:** Hvis SmartScreen vises, trykker du **Mer informasjon** og så **Kjør likevel**.
+
+## Oppdateringer
+
+Fra versjon 1.3.0 oppdaterer Økoled seg selv. Appen virker helt uten internett. Den spør bare GitHub om det finnes en ny versjon når den starter, og laster den ned når du ber om det. Du finner også **Se etter oppdateringer** nederst i sidefeltet.
+
+Har du en eldre versjon, må du laste ned 1.3.0 selv én gang.
 
 ## Lisens
 
